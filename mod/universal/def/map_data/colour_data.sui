@@ -9,7 +9,7 @@
 	prefab_grass_discovered_color:	0xFF575B34	
 
 	outline_color:	0xFFE94D00	
-	navigation_color:	0xFFF87205	
+	navigation_color:	0xFF9FB200	
 	navigation_highlight_color:	0xFFF69125	
 	navigation_fade_color:	0xFFF5860A	
 	navigation_arrow_color:	0xFFffefcc	
